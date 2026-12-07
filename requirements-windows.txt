@@ -1,0 +1,10 @@
+# Windows dependencies: project metadata and direct imports.
+ipykernel
+matplotlib
+numpy
+pandas
+pandas<3
+pyarrow
+pybaseball
+pytest
+scipy
